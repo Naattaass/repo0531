@@ -1,0 +1,26 @@
+# Lab 9 — pliki lokalne, które nie trafiają do repozytorium
+
+# lokalne konfiguracje (w repo tylko *.example.php)
+cfg.php
+cfg_auth.php
+cfg_mail.php
+admin/cfg_admin.php
+
+# zależności Composera (odtwarzane przez composer install);
+# jQuery leży w vendor/ ręcznie, więc zostaje w repo
+/vendor/*
+!/vendor/jquery-4.0.0.min.js
+
+# kopie bazy z danymi i zrzuty
+*.sql.gz
+*backup*.sql
+dump*.sql
+*.dump
+
+# logi
+*.log
+logs/
+
+# poczta testowa (baza Mailpit, zapisane wiadomości)
+mailpit.db
+*.eml
